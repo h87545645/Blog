@@ -1,0 +1,8 @@
+{
+  "cocos": {"text":"Cocos Creator","description":"客户端工具、编辑器扩展与引擎实践"},
+  "unity": {"text":"Unity / ET","description":"Unity 开发、ET 框架与实用组件"},
+  "graphics": {"text":"图形与 Shader","description":"渲染原理、材质与着色器"},
+  "algorithm": {"text":"算法与数据结构","description":"常用算法、LeetCode 与基础结构"},
+  "engineering": {"text":"工程实践","description":"C#、设计模式、Git 和 Linux"},
+  "publish": {"text":"游戏发布","description":"应用商店上架与历史合规笔记"}
+}
